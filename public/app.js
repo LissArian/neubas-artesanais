@@ -1,5 +1,4 @@
-const DEF=[{"pid": 1, "cat": "Cookies", "nome": "Cookie clássico de gotas", "descr": "Crocante por fora, macio no meio, com gotas de chocolate meio amargo.", "preco": 14, "img": "https://images.pexels.com/photos/5379483/pexels-photo-5379483.jpeg", "video": "", "tag": "Mais pedido", "ativo": true}, {"pid": 2, "cat": "Cookies", "nome": "Cookie de doce de leite", "descr": "Massa amanteigada com recheio cremoso do nosso doce de leite.", "preco": 16, "img": "https://images.pexels.com/photos/11844874/pexels-photo-11844874.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 3, "cat": "Cookies", "nome": "Cookie de café com nibs", "descr": "Para quem gosta de torradinho: café, nibs de cacau e flor de sal.", "preco": 15, "img": "https://images.pexels.com/photos/15901842/pexels-photo-15901842.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 4, "cat": "Cookies", "nome": "Caixa 6 cookies sortidos", "descr": "Seleção da fornada em caixa presente, com laço de fita.", "preco": 78, "img": "https://images.pexels.com/photos/17517618/pexels-photo-17517618.jpeg", "video": "", "tag": "Presente", "ativo": true}, {"pid": 13, "cat": "Cookies", "nome": "Biscoitos amanteigados", "descr": "Biscoitinhos de manteiga, soltinhos e dourados, no formato de rosquinha.", "preco": 18, "img": "_assets/MAHc3OPp2VU/1", "video": "", "tag": "", "ativo": true}, {"pid": 5, "cat": "Bolos & Bakes", "nome": "Pão de mel recheado", "descr": "Massa de mel e especiarias, doce de leite e cobertura de chocolate.", "preco": 12, "img": "https://images.pexels.com/photos/9501707/pexels-photo-9501707.jpeg", "video": "", "tag": "Clássico", "ativo": true}, {"pid": 6, "cat": "Bolos & Bakes", "nome": "Bolo de fubá com goiabada", "descr": "Fatia generosa, fofinha, com cubinhos de goiabada derretida.", "preco": 11, "img": "https://images.pexels.com/photos/28729037/pexels-photo-28729037.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 8, "cat": "Bolos & Bakes", "nome": "Madeleines de mel (4 un.)", "descr": "Conchinhas douradas e amanteigadas, saem do forno todo dia.", "preco": 22, "img": "https://images.pexels.com/photos/34982344/pexels-photo-34982344.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 14, "cat": "Bolos & Bakes", "nome": "Broa fitness", "descr": "Broinha mais leve, assada em saquinho individual com laço e cartão.", "preco": 16, "img": "_assets/MAHc3Gj0GDo/1", "video": "", "tag": "Fitness", "ativo": true}, {"pid": 15, "cat": "Bolos & Bakes", "nome": "Broa tradicional", "descr": "Broinhas douradas e macias, com um toque de limão.", "preco": 14, "img": "_assets/MAHc3Bx46Qg/1", "video": "", "tag": "", "ativo": true}, {"pid": 9, "cat": "Patisserie", "nome": "Tortelete de morango", "descr": "Massa sablée, creme de baunilha e morangos frescos.", "preco": 18, "img": "https://images.pexels.com/photos/32590854/pexels-photo-32590854.jpeg", "video": "", "tag": "Da estação", "ativo": true}, {"pid": 10, "cat": "Patisserie", "nome": "Trio de torteletes", "descr": "Três torteletes de frutas para dividir (ou não).", "preco": 49, "img": "https://images.pexels.com/photos/32590853/pexels-photo-32590853.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 11, "cat": "Patisserie", "nome": "Brigadeiros gourmet (6 un.)", "descr": "Chocolate belga, finalizados à mão, em forminhas de papel.", "preco": 36, "img": "https://images.pexels.com/photos/17489051/pexels-photo-17489051.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 16, "cat": "Patisserie", "nome": "Pudim de pote", "descr": "Pudim cremoso de leite condensado com calda de caramelo, no potinho.", "preco": 12, "img": "https://images.pexels.com/photos/34234278/pexels-photo-34234278.png", "video": "", "tag": "", "ativo": true}, {"pid": 18, "cat": "Patisserie", "nome": "Trifle Neubas", "descr": "Nossa sobremesa exclusiva: três camadas de bolo, geleia e doce, como cocada cremosa ou manga caramelizada.", "preco": 22, "img": "_assets/MAHc3Cbalq0/1", "video": "_assets/VAHc3PP8J6M", "tag": "Exclusivo", "ativo": true}, {"pid": 17, "cat": "Saladas de fruta", "nome": "Salada de manga temperada", "descr": "Manga em tiras com tempero da casa, no copo com laço, geladinha.", "preco": 15, "img": "_assets/MAHc3L-F4Bw/1", "video": "", "tag": "Novidade", "ativo": true}];
-const ADMIN_HASH="e5d7ea091a6562c0206b218002fc0c359014ecad53ffa1c8be2ba5a6581c6163";
+const DEF=[{"pid": 1, "cat": "Cookies", "nome": "Cookie clássico de gotas", "descr": "Crocante por fora, macio no meio, com gotas de chocolate meio amargo.", "preco": 14, "img": "https://images.pexels.com/photos/5379483/pexels-photo-5379483.jpeg", "video": "", "tag": "Mais pedido", "ativo": true}, {"pid": 2, "cat": "Cookies", "nome": "Cookie de doce de leite", "descr": "Massa amanteigada com recheio cremoso do nosso doce de leite.", "preco": 16, "img": "https://images.pexels.com/photos/11844874/pexels-photo-11844874.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 3, "cat": "Cookies", "nome": "Cookie de café com nibs", "descr": "Para quem gosta de torradinho: café, nibs de cacau e flor de sal.", "preco": 15, "img": "https://images.pexels.com/photos/15901842/pexels-photo-15901842.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 4, "cat": "Cookies", "nome": "Caixa 6 cookies sortidos", "descr": "Seleção da fornada em caixa presente, com laço de fita.", "preco": 78, "img": "https://images.pexels.com/photos/17517618/pexels-photo-17517618.jpeg", "video": "", "tag": "Presente", "ativo": true}, {"pid": 13, "cat": "Cookies", "nome": "Biscoitos amanteigados", "descr": "Biscoitinhos de manteiga, soltinhos e dourados, no formato de rosquinha.", "preco": 18, "img": "img/biscoitos-amanteigados.jpg", "video": "", "tag": "", "ativo": true}, {"pid": 5, "cat": "Bolos & Bakes", "nome": "Pão de mel recheado", "descr": "Massa de mel e especiarias, doce de leite e cobertura de chocolate.", "preco": 12, "img": "https://images.pexels.com/photos/9501707/pexels-photo-9501707.jpeg", "video": "", "tag": "Clássico", "ativo": true}, {"pid": 6, "cat": "Bolos & Bakes", "nome": "Bolo de fubá com goiabada", "descr": "Fatia generosa, fofinha, com cubinhos de goiabada derretida.", "preco": 11, "img": "https://images.pexels.com/photos/28729037/pexels-photo-28729037.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 8, "cat": "Bolos & Bakes", "nome": "Madeleines de mel (4 un.)", "descr": "Conchinhas douradas e amanteigadas, saem do forno todo dia.", "preco": 22, "img": "https://images.pexels.com/photos/34982344/pexels-photo-34982344.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 14, "cat": "Bolos & Bakes", "nome": "Broa fitness", "descr": "Broinha mais leve, assada em saquinho individual com laço e cartão.", "preco": 16, "img": "img/broa-fitness.jpg", "video": "", "tag": "Fitness", "ativo": true}, {"pid": 15, "cat": "Bolos & Bakes", "nome": "Broa tradicional", "descr": "Broinhas douradas e macias, com um toque de limão.", "preco": 14, "img": "img/broa-tradicional.png", "video": "", "tag": "", "ativo": true}, {"pid": 9, "cat": "Patisserie", "nome": "Tortelete de morango", "descr": "Massa sablée, creme de baunilha e morangos frescos.", "preco": 18, "img": "https://images.pexels.com/photos/32590854/pexels-photo-32590854.jpeg", "video": "", "tag": "Da estação", "ativo": true}, {"pid": 10, "cat": "Patisserie", "nome": "Trio de torteletes", "descr": "Três torteletes de frutas para dividir (ou não).", "preco": 49, "img": "https://images.pexels.com/photos/32590853/pexels-photo-32590853.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 11, "cat": "Patisserie", "nome": "Brigadeiros gourmet (6 un.)", "descr": "Chocolate belga, finalizados à mão, em forminhas de papel.", "preco": 36, "img": "https://images.pexels.com/photos/17489051/pexels-photo-17489051.jpeg", "video": "", "tag": "", "ativo": true}, {"pid": 16, "cat": "Patisserie", "nome": "Pudim de pote", "descr": "Pudim cremoso de leite condensado com calda de caramelo, no potinho.", "preco": 12, "img": "https://images.pexels.com/photos/34234278/pexels-photo-34234278.png", "video": "", "tag": "", "ativo": true}, {"pid": 18, "cat": "Patisserie", "nome": "Trifle Neubas", "descr": "Nossa sobremesa exclusiva: três camadas de bolo, geleia e doce, como cocada cremosa ou manga caramelizada.", "preco": 22, "img": "img/trifle.jpg", "video": "img/trifle.mp4", "tag": "Exclusivo", "ativo": true}, {"pid": 17, "cat": "Saladas de fruta", "nome": "Salada de manga temperada", "descr": "Manga em tiras com tempero da casa, no copo com laço, geladinha.", "preco": 15, "img": "img/salada-manga.jpg", "video": "", "tag": "Novidade", "ativo": true}];
 const TAM=[{n:4,nome:"Mini",d:0},{n:8,nome:"Clássica",d:.05},{n:12,nome:"Festa",d:.10}];
 const EMB=[{id:"kraft",n:"Caixa kraft",s:"Papel reciclado e barbante",p:0},{id:"pres",n:"Caixa presente",s:"Laço de fita e cartão",p:9}];
 const PL=[
@@ -33,6 +32,12 @@ async function sheetsPost(payload){
  if(!r.ok)throw new Error("HTTP "+r.status);
  return r.json();
 }
+async function adminPost(payload){
+ const r=await fetch("/api/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...payload,token:getAdmToken()})});
+ const j=await r.json().catch(()=>({isOk:false,error:"HTTP "+r.status}));
+ if(r.status===401){sairAdm();location.hash="#/entrar"}
+ return j;
+}
 const store={
  async init(){
   if(SHEETS_URL && SHEETS_URL.startsWith("http")){
@@ -50,7 +55,7 @@ const store={
  async create(rec){
   if(SHEETS_URL && SHEETS_URL.startsWith("http")){
    try{
-    const j=await sheetsPost({action:"create_product",adminHash:getAdmHash(),record:rec});
+    const j=await adminPost({action:"create_product",record:rec});
     if(j.isOk&&Array.isArray(j.products)){persist(j.products);setRows(j.products)}
     return j;
    }catch(err){return{isOk:false,error:err}}
@@ -68,7 +73,7 @@ const store={
  async update(rec){
   if(SHEETS_URL && SHEETS_URL.startsWith("http")){
    try{
-    const j=await sheetsPost({action:"update_product",adminHash:getAdmHash(),record:rec});
+    const j=await adminPost({action:"update_product",record:rec});
     if(j.isOk&&Array.isArray(j.products)){persist(j.products);setRows(j.products)}
     return j;
    }catch(err){return{isOk:false,error:err}}
@@ -78,7 +83,7 @@ const store={
  async remove(rec){
   if(SHEETS_URL && SHEETS_URL.startsWith("http")){
    try{
-    const j=await sheetsPost({action:"delete_product",adminHash:getAdmHash(),record:rec});
+    const j=await adminPost({action:"delete_product",record:rec});
     if(j.isOk&&Array.isArray(j.products)){persist(j.products);setRows(j.products)}
     return j;
    }catch(err){return{isOk:false,error:err}}
@@ -223,9 +228,9 @@ document.addEventListener("keydown",e=>{if(e.key=="Escape"){abrir(false);fecharM
 
 /* ===== login ===== */
 const getUser=()=>{try{return JSON.parse(localStorage.getItem("neubas-user"))}catch(e){return null}};
-const isAdm=()=>sessionStorage.getItem("neubas-adm")==="1";
-const getAdmHash=()=>sessionStorage.getItem("neubas-adm-hash")||"";
-async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("neubas·"+t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+const getAdmToken=()=>sessionStorage.getItem("neubas-adm-token")||"";
+const isAdm=()=>{const exp=+getAdmToken().split(".")[0];return exp>Date.now()};
+function sairAdm(){sessionStorage.removeItem("neubas-adm-token");sessionStorage.removeItem("neubas-adm");sessionStorage.removeItem("neubas-adm-hash");topo()}
 function topo(){const u=getUser();$("#userbtn").textContent=u?"Olá, "+u.nome.split(" ")[0]:"Entrar";$("#painelbtn").hidden=!isAdm()}
 function loginView(){
  const u=getUser();let eq=false;
@@ -234,13 +239,13 @@ function loginView(){
   c.innerHTML=`<h1>Olá, ${esc(u.nome.split(" ")[0])}!</h1><p class="s">Você está dentro. Seus dados já vêm preenchidos na hora de finalizar o pedido.</p><p class="s"><b>${esc(u.email)}</b>${u.wpp?"<br>"+esc(u.wpp):""}</p><a class="btn" href="#loja" style="display:block;text-align:center;margin-top:18px">Voltar à mesa</a><button class="eq" id="sair">Sair da conta</button>`;
   $("#sair").onclick=()=>{localStorage.removeItem("neubas-user");topo();location.hash="#/entrar";loginView()};return}
  c.innerHTML=`<h1>Entrar na Neubas</h1><p class="s">Sem senha: é só dizer quem você é.</p>
- <form id="lf"><div id="cli"><label>Nome<input id="ln" required autocomplete="name"></label><label>E-mail<input id="le" type="email" required autocomplete="email"></label><label>WhatsApp <span style="font-weight:400;color:var(--mut)">(opcional)</span><input id="lw" inputmode="tel" autocomplete="tel"></label></div>
+ <form id="lf" class="fm"><div id="cli"><label>Nome<input id="ln" required autocomplete="name"></label><label>E-mail<input id="le" type="email" required autocomplete="email"></label><label>WhatsApp <span style="font-weight:400;color:var(--mut)">(opcional)</span><input id="lw" inputmode="tel" autocomplete="tel"></label></div>
  <div id="eqb" class="eqbox" hidden><label>Código de acesso da equipe<input id="lc" type="password" autocomplete="off"></label></div>
  <div class="erro" id="lerr" role="alert"></div><button class="btn" id="lbtn">Entrar</button></form>
  <p class="nota">Seus dados ficam guardados só neste aparelho.</p><button class="eq" id="eqt">Acesso da equipe</button>`;
  $("#eqt").onclick=()=>{eq=!eq;$("#cli").hidden=eq;$("#eqb").hidden=!eq;$("#ln").required=$("#le").required=eq?false:true;$("#eqt").textContent=eq?"Sou cliente":"Acesso da equipe";$("#lbtn").textContent=eq?"Entrar no painel":"Entrar";$("#lerr").textContent="";(eq?$("#lc"):$("#ln")).focus()};
  $("#lf").onsubmit=async e=>{e.preventDefault();
-  if(eq){const h=await sha($("#lc").value.trim());if(h!==ADMIN_HASH){$("#lerr").textContent="Código incorreto.";return}sessionStorage.setItem("neubas-adm","1");sessionStorage.setItem("neubas-adm-hash",h);topo();location.hash="#/admin";return}
+  if(eq){const b=$("#lbtn");b.disabled=true;$("#lerr").textContent="";let j;try{const r=await fetch("/api/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"login",code:$("#lc").value})});j=await r.json()}catch(err){j={isOk:false,error:"Não foi possível conectar ao servidor."}}b.disabled=false;if(!j.isOk||!j.token){$("#lerr").textContent=j.error||"Código incorreto.";return}sessionStorage.setItem("neubas-adm-token",j.token);topo();location.hash="#/admin";return}
   localStorage.setItem("neubas-user",JSON.stringify({nome:$("#ln").value.trim(),email:$("#le").value.trim(),wpp:$("#lw").value.trim()}));topo();location.hash="#loja"};
 }
 
@@ -290,7 +295,7 @@ function formProd(p){
    else r=await store.create(rec)}catch(err){r={isOk:false,error:err}}
   if(r.isOk){fecharMod();toast("Produto salvo.")}else{$("#perr").textContent="Não consegui salvar"+(r.error&&r.error.message?": "+r.error.message:".")+" Tente de novo em alguns segundos.";s.disabled=false;s.textContent="Salvar"}};
 }
-$("#sairadm").onclick=()=>{sessionStorage.removeItem("neubas-adm");sessionStorage.removeItem("neubas-adm-hash");topo();location.hash="#loja"};
+$("#sairadm").onclick=()=>{sairAdm();location.hash="#loja"};
 
 /* ===== páginas informativas ===== */
 const INFO={
@@ -309,6 +314,10 @@ function infoView(k){
   let r;try{r=await store.order({msg_data:new Date().toISOString(),msg_nome:f.n.value.trim(),msg_contato:f.c.value.trim(),msg_texto:f.m.value.trim()})}catch(x){r={isOk:false}}
   if(!r.isOk){$("#ferr").textContent="Não consegui enviar. Tente de novo.";b.disabled=false;b.textContent="Enviar mensagem";return}
   c.innerHTML=`<div class="okmsg"><div class="big" style="font-size:56px;color:var(--lim)">✓</div><h1>Mensagem enviada!</h1><p class="lead2">Obrigada! A Neubas responde assim que possível.</p><a class="btn" href="#loja" style="display:inline-block">Voltar à mesa</a></div>`}}
+
+/* ===== fallback de imagens ===== */
+/* imagens cadastradas na planilha que não existem no site mostram o logo em vez de um ícone quebrado */
+addEventListener("error",e=>{const t=e.target;if(t.tagName!=="IMG"||t.dataset.fb||t.closest(".brand"))return;t.dataset.fb=1;t.classList.add("fb");t.src="img/logo.png"},true);
 
 /* ===== rotas ===== */
 function route(){
