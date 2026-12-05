@@ -12,8 +12,8 @@ button{font:inherit;cursor:pointer}
 header{position:sticky;top:0;z-index:20;background:var(--cre);border-bottom:2px solid var(--mor)}
 .nav{display:flex;align-items:center;gap:24px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand .logo{width:42px;height:42px;border-radius:50%;background:var(--mor);display:grid;place-items:center;overflow:hidden;color:var(--cre);font-family:Fraunces,serif;font-weight:800;font-size:22px}
-.brand .logo img{width:30px;height:30px;object-fit:contain}
+.brand .logo{width:48px;height:48px;border-radius:50%;background:var(--mor);display:grid;place-items:center;overflow:hidden;color:var(--cre);font-family:Fraunces,serif;font-weight:800;font-size:24px}
+.brand .logo img{width:88%;height:88%;object-fit:contain;transform:scale(1.15)}
 .brand b{font-family:Fraunces,serif;font-size:30px;color:var(--mor);letter-spacing:-.03em}
 nav{display:flex;gap:22px;margin-left:auto;font-weight:500}
 nav a{text-decoration:none}nav a:hover{color:var(--mor)}
